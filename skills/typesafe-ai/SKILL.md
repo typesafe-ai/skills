@@ -53,7 +53,8 @@ model behavior. Read the relevant pages as part of the task.
 - Models, context limits, and rate limits: [models](https://docs.typesafe.ai/go/models.md). Known
   model weak spots and their workarounds are on the
   [jaggedness page](https://docs.typesafe.ai/go/jaggedness.md).
-- Architecture: [how to build with TypeSafe](https://docs.typesafe.ai/go/how-to-build.md),
+- Architecture: [best practices](https://docs.typesafe.ai/go/best-practices.md), starting with
+  [decomposition](https://docs.typesafe.ai/go/decomposition.md),
   [patterns](https://docs.typesafe.ai/go/patterns.md), and
   [cookbooks](https://docs.typesafe.ai/go/cookbooks.md). The cookbook closest to your use case is a
   good starting point for a new workflow.
